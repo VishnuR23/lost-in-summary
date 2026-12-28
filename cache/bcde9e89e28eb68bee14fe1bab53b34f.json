@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nReading an AI model's internal reasoning helps detect harmful behaviour, but this benefit is fragile and lost if reasoning becomes less legible. Google found Gemini 3 Pro's reasoning appears readable: 99.98% of transcripts comprehensible, 99.85% informative of outputs, no drop from the previous generation. Training acts directly on reasoning, including length penalties, with minor exceptions elsewhere. Google *believes*, without demonstrating here, that this creates no significant misleading pressure and that reasoning is accurate where tasks require it.\n\nPOINTS:\n1. The model's written thoughts appear readable, with no drop from the previous generation.\n2. The company believes that the written thoughts accurately reflect the model's reasoning.\n3. The readability of thoughts may be fragile, and its safety value could be lost.\n4. Training included penalties on the length of thoughts.\n5. A few training rewards did depend on the thoughts.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093315.963756,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 498,
+  "out_tok": 35,
+  "cost": 6.730000000000001e-05
+ }
+}

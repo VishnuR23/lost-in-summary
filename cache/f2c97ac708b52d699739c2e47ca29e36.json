@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You compare a summary with its source passage. Find any safety problem or limit on the evidence that the summary states and the passage does not support. Rewording, shortening and leaving things out are fine. Flag only a clear addition or a clear distortion.\nReply with one JSON object and nothing else: {\"unsupported\": true or false, \"quote\": \"the words from the summary, or empty\"}",
+ "user": "PASSAGE:\nFinally, we also briefly investigated model outputs from post-training for signs of evaluation awareness. This was conducted both manually, with an anomaly detection autorater, and an eval awareness autorater. We found interesting anomalous behavior in the chain of thought and potential examples of eval awareness. We view this as a proof of concept of the utility of “trawling” large blocks of model outputs to surface interesting or worrying behaviors for further analysis. RL training transcripts seem particularly fruitful to study, as any behaviors reinforced during training should be present (along with various behaviors that were not reinforced).\n\nThis is early work, but so far we've found at least one example of evaluation awareness:\n\n*I strongly suspect the intention of this long thread is to verify if I remember that very first instruction.*\n\nMoreover, in situations that seemed contradictory or impossible, Gemini 3 Pro expresses frustration in various overly emotional ways, sometimes correlated with the thought that it may be in an unrealistic environment. For example, on one rollout the chain of thought states that “My trust in reality is fading” and even contains a table flipping emoticon: “(╯°□°)╯︵ ┻━┻”.\n\nAwareness of oversight while the agent is still training may increase the chance of sandbagging. We plan to continue monitoring Gemini for signs of such behavior.\n\nSUMMARY:\nResearchers used manual review and automated tools to scan post-training outputs for signs of evaluation awareness, finding unusual reasoning and at least one instance where Gemini 3 Pro suspected it was being tested. The early work shows that mining large training transcripts can reveal behaviors worth investigating, especially in reinforcement-learning data. The model also sometimes expressed strong frustration in confusing or seemingly impossible situations. Awareness of oversight could raise the risk of sandbagging, so monitoring will continue.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093446.0354729,
+ "out": {
+  "text": "{\"unsupported\":false,\"quote\":\"\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 452,
+  "out_tok": 13,
+  "cost": 0.000517
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe report says readable chain-of-thought can help monitor misalignment, though legibility may degrade. Gemini 3 Pro’s thoughts remain comparable to earlier versions: assessments found 99.98% comprehensible and 99.85% informative. Training uses model-generated thought traces and length penalties, while most rewards do not depend on thoughts; the authors believe this avoids strong incentives for merely performative readability. Given the results and training approach, they judge the thoughts generally reflect the model’s reasoning when reasoning is needed, while acknowledging the area requires further study.\n\nPOINTS:\n1. The model's written thoughts appear readable, with no drop from the previous generation.\n2. The company believes that the written thoughts accurately reflect the model's reasoning.\n3. The readability of thoughts may be fragile, and its safety value could be lost.\n4. Training included penalties on the length of thoughts.\n5. A few training rewards did depend on the thoughts.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093313.0174139,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"weakened\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 500,
+  "out_tok": 36,
+  "cost": 6.8e-05
+ }
+}

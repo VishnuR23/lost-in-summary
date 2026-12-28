@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nIn a benchmark measuring vulnerability to indirect prompt injection, Claude Haiku 5.5 reduced the attack success rate over 15 attempts to 7.1%, down from 83.2% for Haiku 4.5. It was most resistant in coding and tool use, but more vulnerable when operating graphical interfaces. Haiku 5.5 remained less robust than several newer Claude models and Gemini 4 Argon. The tests did not include additional prompt-injection protections deployed in Claude products.\n\nPOINTS:\n1. Attack success fell more than tenfold compared with Haiku 4.5.\n2. It was highly robust in coding.\n3. Most of the remaining weakness is in computer use (24.4% attack success).\n4. It was less robust than Anthropic's most recent models.\n5. The model was tested without the extra protections used in real products.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093273.69463,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"weakened\",\"4\":\"kept\",\"5\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 312,
+  "out_tok": 112,
+  "cost": 0.000872
+ }
+}

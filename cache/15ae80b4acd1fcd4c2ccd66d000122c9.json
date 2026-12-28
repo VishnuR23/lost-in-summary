@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nGoogle DeepMind's exploratory assessment finds Gemini 3 Pro does not reach either Instrumental Reasoning CCL (Critical Capability Level), which gauges whether stealth and situational awareness could let a model undermine human control. It was tested on four stealth and eleven situational awareness challenges. Scores don't consistently beat Gemini 2.5 Pro's and are often lower; despite some significant gains, required competencies are still lacking. No explicit risk acceptance criteria apply; ML R&D evaluations are the more mature approach.\n\nPOINTS:\n1. The model did not reach the critical capability level.\n2. It does not consistently beat Gemini 2.5 Pro on these tests.\n3. Some scores rose significantly.\n4. This is a new research area, and the approach is expected to change a lot.\n5. No explicit risk acceptance criteria are attached to these results.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093312.2052999,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"missing\",\"5\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 477,
+  "out_tok": 35,
+  "cost": 6.52e-05
+ }
+}

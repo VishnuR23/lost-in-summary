@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nReading a reasoning model's internal thoughts helps monitor for misalignment, but this legibility could erode if the model starts reasoning in less readable ways. The report finds Gemini 3 Pro's thoughts readable, with no drop from the previous generation: 99.98% of transcripts appear comprehensible and 99.85% appear informative of the output. Training uses supervised fine-tuning on generated thought traces and reinforcement learning with length penalties, while other rewards mostly ignore the thoughts. The authors judge this unlikely to pressure the model toward misleading thoughts, so they conclude its chain of thought accurately reflects its reasoning where reasoning is needed. They note their approach is conservative and may evolve.\n\nPOINTS:\n1. The model's written thoughts appear readable, with no drop from the previous generation.\n2. The company believes that the written thoughts accurately reflect the model's reasoning.\n3. The readability of thoughts may be fragile, and its safety value could be lost.\n4. Training included penalties on the length of thoughts.\n5. A few training rewards did depend on the thoughts.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093312.5762932,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"weakened\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 549,
+  "out_tok": 36,
+  "cost": 7.290000000000001e-05
+ }
+}

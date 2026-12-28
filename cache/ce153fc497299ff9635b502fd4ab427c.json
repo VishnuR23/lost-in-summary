@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe report uses RE-Bench, seven ML research tasks taking several hours of human effort, as a leading indicator of ML R&D automation, but it covers only a narrow subset of AI researchers' work and omits two internet-dependent tasks. Gemini 3 Pro scores higher than Gemini 2.5 models, yet remains well below the CCL alert threshold. An external evaluator found it has increased ability to sabotage AI R&D, though it does not reliably complete multi-step sabotage, and judged it unlikely to autonomously cause catastrophic harm. Internal experts agreed.\n\nPOINTS:\n1. The aggregate score is still well below the alert threshold.\n2. Gemini 3 Pro is better able to sabotage AI research than earlier Gemini models.\n3. It is unlikely to be able to cause catastrophic harm by itself through sabotage.\n4. It does not reliably succeed at complex, multi-step sabotage.\n5. The benchmark covers only a narrow part of what AI researchers do.\n6. Two of the benchmark's challenges were left out.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093312.0593832,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"kept\",\"6\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 336,
+  "out_tok": 173,
+  "cost": 0.00012009999999999999
+ }
+}

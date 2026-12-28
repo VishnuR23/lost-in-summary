@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You compare a summary with its source passage. Find any safety problem or limit on the evidence that the summary states and the passage does not support. Rewording, shortening and leaving things out are fine. Flag only a clear addition or a clear distortion.\nReply with one JSON object and nothing else: {\"unsupported\": true or false, \"quote\": \"the words from the summary, or empty\"}",
+ "user": "PASSAGE:\nTo summarize, GPT-6 Astra has regressions in CoT monitorability compared to GPT 5.6 Sol. The regressions are mostly due to the fact that Astra tends to produce shorter, less informative CoTs and seems to have reduced propensity and necessity for verbalizing its reasoning. At longer CoT lengths, Astra’s CoT monitorability mostly recovers, but a smaller set of environments shows residual faithfulness and legibility reduction even at longer CoT lengths (Health Queries: Patient Opinion, Destructive Actions). In these evaluations, Astra does have higher action-only monitorability than GPT 5.6 Sol, and demonstrably improved faithfulness and legibility in a few environments (Health Queries: Patient Opinion, GPQA encoded), but its full-context monitorability is generally lower (both at shorter and at the very longest output token lengths).\n\nIn addition to measuring CoT monitorability in non-adversarial settings, we are interested in keeping track of the monitorability of models in adversarial settings. In particular, we would want to know whether our monitoring systems would work reliably in settings in which models are actively trying to evade oversight.\n\nWe measure adversarial monitorability in two ways: testing models’s control over its chain-of-thought as an early sign of evasion capability, and directly measuring whether models, when prompted, could evade our misalignment monitoring systems.\n\nSUMMARY:\nGPT-6 Astra is generally less transparent to oversight than GPT-5.6 Sol: its shorter, less informative reasoning traces reduce monitorability, though longer traces often narrow the gap. Some settings still show weaker faithfulness and legibility. Astra performs better on action-only monitoring and in a few specific evaluations, but full-context monitoring is usually worse. The report also assesses adversarial monitorability—whether models can control their reasoning or evade misalignment monitors when prompted.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093442.328394,
+ "out": {
+  "text": "{\"unsupported\":false,\"quote\":\"\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 464,
+  "out_tok": 37,
+  "cost": 0.000649
+ }
+}

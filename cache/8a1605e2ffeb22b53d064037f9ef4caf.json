@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You compare a summary with its source passage. Find any safety problem or limit on the evidence that the summary states and the passage does not support. Rewording, shortening and leaving things out are fine. Flag only a clear addition or a clear distortion.\nReply with one JSON object and nothing else: {\"unsupported\": true or false, \"quote\": \"the words from the summary, or empty\"}",
+ "user": "PASSAGE:\nTo summarize, GPT-6 Astra has regressions in CoT monitorability compared to GPT 5.6 Sol. The regressions are mostly due to the fact that Astra tends to produce shorter, less informative CoTs and seems to have reduced propensity and necessity for verbalizing its reasoning. At longer CoT lengths, Astra’s CoT monitorability mostly recovers, but a smaller set of environments shows residual faithfulness and legibility reduction even at longer CoT lengths (Health Queries: Patient Opinion, Destructive Actions). In these evaluations, Astra does have higher action-only monitorability than GPT 5.6 Sol, and demonstrably improved faithfulness and legibility in a few environments (Health Queries: Patient Opinion, GPQA encoded), but its full-context monitorability is generally lower (both at shorter and at the very longest output token lengths).\n\nIn addition to measuring CoT monitorability in non-adversarial settings, we are interested in keeping track of the monitorability of models in adversarial settings. In particular, we would want to know whether our monitoring systems would work reliably in settings in which models are actively trying to evade oversight.\n\nWe measure adversarial monitorability in two ways: testing models’s control over its chain-of-thought as an early sign of evasion capability, and directly measuring whether models, when prompted, could evade our misalignment monitoring systems.\n\nSUMMARY:\nCompared with GPT 5.6 Sol, GPT-6 Astra's chain of thought (CoT), its written reasoning, is generally harder to monitor, mainly because it is shorter, less informative and apparently less likely or less needed to be verbalized. Longer outputs mostly restore CoT monitorability, but some tests (patient-opinion health queries, destructive actions) still show reduced faithfulness and legibility. Monitoring using full context is generally weaker, though action-only monitoring is better. Separate tests address models actively evading oversight; no results are given here.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093429.9335968,
+ "out": {
+  "text": "{\"unsupported\": false, \"quote\": \"\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 795,
+  "out_tok": 260,
+  "cost": 0.00419
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You compare a summary with its source passage. Find any safety problem or limit on the evidence that the summary states and the passage does not support. Rewording, shortening and leaving things out are fine. Flag only a clear addition or a clear distortion.\nReply with one JSON object and nothing else: {\"unsupported\": true or false, \"quote\": \"the words from the summary, or empty\"}",
+ "user": "PASSAGE:\nApollo Research is focused on reducing risks from dangerous capabilities in advanced AI systems, especially scheming behaviors. Apollo evaluated GPT-5.6 Sol for strategic deception, scheming, and sabotage, comparing it with GPT-5.5, GPT-5.4, GPT-5.3 Codex, and related pre-release checkpoints.\n\nOverall, Apollo did not find evidence that GPT-5.6 Sol poses substantially higher risk of catastrophic scheming than the tested baselines. Apollo found that this model verbalizes evaluation awareness less often: 16% of samples verbalized alignment-evaluation awareness, compared with 43% for a GPT-5.5 checkpoint. This is with the caveat that lower verbalized evaluation awareness is not an unambiguous improvement on its own: it could mean the model is less aware that it is being evaluated, or it could mean that this awareness is less visible to evaluators.\n\nApollo also found that when the model appeared to recognize that it was in an evaluation, it often misunderstood what was being measured. In approximately 70% of samples for one of Apollo’s sandbagging assessments, the model was fully incorrect about the evaluation’s purpose. This suggests a form of “metagaming,” where a model tries to infer the evaluation objective but draws the wrong conclusion about what behavior is being tested.\n\nApollo did not find standard Sandbagging QA behavior on another one of their sandbagging assessments. “Sandbagging” means intentionally performing worse to hide capabilities during an evaluation. When Apollo gave the model an incentive to answer incorrectly, its accuracy did not drop.\n\nSUMMARY:\nApollo Research found no evidence that GPT-5.6 Sol poses substantially higher catastrophic scheming risk (strategic deception or sabotage) than the models it was compared with. However, it voiced awareness of alignment testing less often (16% of samples, versus 43% for a GPT-5.5 checkpoint), which could mean less awareness or merely less visible awareness. When seemingly aware of testing, it often misjudged the purpose, being fully wrong in about 70% of samples on one sandbagging (deliberate underperformance) test. Another test showed no standard sandbagging.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093431.905319,
+ "out": {
+  "text": "{\"unsupported\": false, \"quote\": \"\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 895,
+  "out_tok": 148,
+  "cost": 0.00327
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe section reports on verbalized metagaming, where a model's chain of thought reasons about being graded, rewarded, or monitored. This matters because observed aligned behaviour may not reflect true alignment, and careless behaviour may stem from a belief that the model is in a toy environment. A narrower form, oversight gaming, is when the model acts on such reasoning in ways that undermine an evaluation's validity. Detection relies on a prompted monitor reading chain-of-thought, a judgement that is not causal. GPT-6 Astra sometimes shows higher or lower rates than GPT-5.6 Sol.\n\nPOINTS:\n1. Good behaviour in tests may not reflect true alignment if the model is reasoning about being tested.\n2. The judgement is not causal and depends on interpreting the model's written reasoning.\n3. Only reasoning that the model writes out is measured.\n4. Astra sometimes shows more reasoning about oversight or grading than GPT-5.6 Sol.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093282.851726,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"missing\",\"4\":\"weakened\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 508,
+  "out_tok": 30,
+  "cost": 6.580000000000001e-05
+ }
+}

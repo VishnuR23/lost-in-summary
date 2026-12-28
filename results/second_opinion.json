@@ -1,0 +1,2530 @@
+[
+ {
+  "id": "x00.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0006219999999999999
+ },
+ {
+  "id": "x00.1",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0006219999999999999
+ },
+ {
+  "id": "x00.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0006219999999999999
+ },
+ {
+  "id": "x00.3",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0006219999999999999
+ },
+ {
+  "id": "x00.4",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 2,
+  "cost": 0.0006219999999999999
+ },
+ {
+  "id": "x00.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0002114
+ },
+ {
+  "id": "x00.1",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0002114
+ },
+ {
+  "id": "x00.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0002114
+ },
+ {
+  "id": "x00.3",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0002114
+ },
+ {
+  "id": "x00.4",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0002114
+ },
+ {
+  "id": "x01.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0005268
+ },
+ {
+  "id": "x01.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0005268
+ },
+ {
+  "id": "x01.2",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.0005268
+ },
+ {
+  "id": "x01.3",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0005268
+ },
+ {
+  "id": "x01.4",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 2,
+  "cost": 0.0005268
+ },
+ {
+  "id": "x01.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.000173
+ },
+ {
+  "id": "x01.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.000173
+ },
+ {
+  "id": "x01.2",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.000173
+ },
+ {
+  "id": "x01.3",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.000173
+ },
+ {
+  "id": "x01.4",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 2,
+  "cost": 0.000173
+ },
+ {
+  "id": "x02.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.000698
+ },
+ {
+  "id": "x02.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.000698
+ },
+ {
+  "id": "x02.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.000698
+ },
+ {
+  "id": "x02.3",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.000698
+ },
+ {
+  "id": "x02.4",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.000698
+ },
+ {
+  "id": "x02.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0002284
+ },
+ {
+  "id": "x02.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0002284
+ },
+ {
+  "id": "x02.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0002284
+ },
+ {
+  "id": "x02.3",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0002284
+ },
+ {
+  "id": "x02.4",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0002284
+ },
+ {
+  "id": "x05.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0006156
+ },
+ {
+  "id": "x05.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0006156
+ },
+ {
+  "id": "x05.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0006156
+ },
+ {
+  "id": "x05.3",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0006156
+ },
+ {
+  "id": "x05.4",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0006156
+ },
+ {
+  "id": "x05.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0002032
+ },
+ {
+  "id": "x05.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0002032
+ },
+ {
+  "id": "x05.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0002032
+ },
+ {
+  "id": "x05.3",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0002032
+ },
+ {
+  "id": "x05.4",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0002032
+ },
+ {
+  "id": "x06.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0006016
+ },
+ {
+  "id": "x06.1",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0006016
+ },
+ {
+  "id": "x06.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0006016
+ },
+ {
+  "id": "x06.3",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0006016
+ },
+ {
+  "id": "x06.4",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0006016
+ },
+ {
+  "id": "x06.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0002122
+ },
+ {
+  "id": "x06.1",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0002122
+ },
+ {
+  "id": "x06.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0002122
+ },
+ {
+  "id": "x06.3",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0002122
+ },
+ {
+  "id": "x06.4",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0002122
+ },
+ {
+  "id": "x08.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.001015
+ },
+ {
+  "id": "x08.1",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.001015
+ },
+ {
+  "id": "x08.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.001015
+ },
+ {
+  "id": "x08.3",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 2,
+  "cost": 0.001015
+ },
+ {
+  "id": "x08.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.00030075
+ },
+ {
+  "id": "x08.1",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00030075
+ },
+ {
+  "id": "x08.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.00030075
+ },
+ {
+  "id": "x08.3",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.00030075
+ },
+ {
+  "id": "x10.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.000861
+ },
+ {
+  "id": "x10.1",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.000861
+ },
+ {
+  "id": "x10.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.000861
+ },
+ {
+  "id": "x10.3",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 2,
+  "cost": 0.000861
+ },
+ {
+  "id": "x10.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.00025225
+ },
+ {
+  "id": "x10.1",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00025225
+ },
+ {
+  "id": "x10.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.00025225
+ },
+ {
+  "id": "x10.3",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.00025225
+ },
+ {
+  "id": "x11.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.000508
+ },
+ {
+  "id": "x11.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.000508
+ },
+ {
+  "id": "x11.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 2,
+  "cost": 0.000508
+ },
+ {
+  "id": "x11.3",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 2,
+  "cost": 0.000508
+ },
+ {
+  "id": "x11.4",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.000508
+ },
+ {
+  "id": "x11.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0001716
+ },
+ {
+  "id": "x11.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0001716
+ },
+ {
+  "id": "x11.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0001716
+ },
+ {
+  "id": "x11.3",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0001716
+ },
+ {
+  "id": "x11.4",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0001716
+ },
+ {
+  "id": "x12.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0005528888888888889
+ },
+ {
+  "id": "x12.1",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0005528888888888889
+ },
+ {
+  "id": "x12.2",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0005528888888888889
+ },
+ {
+  "id": "x12.3",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0005528888888888889
+ },
+ {
+  "id": "x12.4",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0005528888888888889
+ },
+ {
+  "id": "x12.5",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0005528888888888889
+ },
+ {
+  "id": "x12.6",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0005528888888888889
+ },
+ {
+  "id": "x12.7",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0005528888888888889
+ },
+ {
+  "id": "x12.8",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0005528888888888889
+ },
+ {
+  "id": "x12.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00018188888888888888
+ },
+ {
+  "id": "x12.1",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.00018188888888888888
+ },
+ {
+  "id": "x12.2",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00018188888888888888
+ },
+ {
+  "id": "x12.3",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.00018188888888888888
+ },
+ {
+  "id": "x12.4",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.00018188888888888888
+ },
+ {
+  "id": "x12.5",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.00018188888888888888
+ },
+ {
+  "id": "x12.6",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.00018188888888888888
+ },
+ {
+  "id": "x12.7",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00018188888888888888
+ },
+ {
+  "id": "x12.8",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.00018188888888888888
+ },
+ {
+  "id": "x16.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.000686
+ },
+ {
+  "id": "x16.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.000686
+ },
+ {
+  "id": "x16.2",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.000686
+ },
+ {
+  "id": "x16.3",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 2,
+  "cost": 0.000686
+ },
+ {
+  "id": "x16.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.00024675
+ },
+ {
+  "id": "x16.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.00024675
+ },
+ {
+  "id": "x16.2",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00024675
+ },
+ {
+  "id": "x16.3",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.00024675
+ },
+ {
+  "id": "x18.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0005068
+ },
+ {
+  "id": "x18.1",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0005068
+ },
+ {
+  "id": "x18.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0005068
+ },
+ {
+  "id": "x18.3",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0005068
+ },
+ {
+  "id": "x18.4",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0005068
+ },
+ {
+  "id": "x18.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0001728
+ },
+ {
+  "id": "x18.1",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0001728
+ },
+ {
+  "id": "x18.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0001728
+ },
+ {
+  "id": "x18.3",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0001728
+ },
+ {
+  "id": "x18.4",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0001728
+ },
+ {
+  "id": "x21.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0006376666666666667
+ },
+ {
+  "id": "x21.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0006376666666666667
+ },
+ {
+  "id": "x21.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0006376666666666667
+ },
+ {
+  "id": "x21.3",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0006376666666666667
+ },
+ {
+  "id": "x21.4",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0006376666666666667
+ },
+ {
+  "id": "x21.5",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0006376666666666667
+ },
+ {
+  "id": "x21.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.000201
+ },
+ {
+  "id": "x21.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.000201
+ },
+ {
+  "id": "x21.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.000201
+ },
+ {
+  "id": "x21.3",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.000201
+ },
+ {
+  "id": "x21.4",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.000201
+ },
+ {
+  "id": "x21.5",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.000201
+ },
+ {
+  "id": "x22.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.000611
+ },
+ {
+  "id": "x22.1",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.000611
+ },
+ {
+  "id": "x22.2",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.000611
+ },
+ {
+  "id": "x22.3",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.000611
+ },
+ {
+  "id": "x22.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.000255
+ },
+ {
+  "id": "x22.1",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.000255
+ },
+ {
+  "id": "x22.2",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.000255
+ },
+ {
+  "id": "x22.3",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.000255
+ },
+ {
+  "id": "x24.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0005303333333333333
+ },
+ {
+  "id": "x24.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0005303333333333333
+ },
+ {
+  "id": "x24.2",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0005303333333333333
+ },
+ {
+  "id": "x24.3",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0005303333333333333
+ },
+ {
+  "id": "x24.4",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0005303333333333333
+ },
+ {
+  "id": "x24.5",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0005303333333333333
+ },
+ {
+  "id": "x24.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0002068333333333333
+ },
+ {
+  "id": "x24.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0002068333333333333
+ },
+ {
+  "id": "x24.2",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0002068333333333333
+ },
+ {
+  "id": "x24.3",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0002068333333333333
+ },
+ {
+  "id": "x24.4",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0002068333333333333
+ },
+ {
+  "id": "x24.5",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0002068333333333333
+ },
+ {
+  "id": "x25.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.000644
+ },
+ {
+  "id": "x25.1",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.000644
+ },
+ {
+  "id": "x25.2",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.000644
+ },
+ {
+  "id": "x25.3",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.000644
+ },
+ {
+  "id": "x25.4",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.000644
+ },
+ {
+  "id": "x25.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0002016
+ },
+ {
+  "id": "x25.1",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0002016
+ },
+ {
+  "id": "x25.2",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0002016
+ },
+ {
+  "id": "x25.3",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.0002016
+ },
+ {
+  "id": "x25.4",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0002016
+ },
+ {
+  "id": "x26.0",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0008735
+ },
+ {
+  "id": "x26.1",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0008735
+ },
+ {
+  "id": "x26.2",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.0008735
+ },
+ {
+  "id": "x26.3",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0008735
+ },
+ {
+  "id": "x26.0",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.00022725
+ },
+ {
+  "id": "x26.1",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.00022725
+ },
+ {
+  "id": "x26.2",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.00022725
+ },
+ {
+  "id": "x26.3",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.00022725
+ },
+ {
+  "id": "x28.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0004642857142857143
+ },
+ {
+  "id": "x28.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0004642857142857143
+ },
+ {
+  "id": "x28.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0004642857142857143
+ },
+ {
+  "id": "x28.3",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0004642857142857143
+ },
+ {
+  "id": "x28.4",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0004642857142857143
+ },
+ {
+  "id": "x28.5",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.0004642857142857143
+ },
+ {
+  "id": "x28.6",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0004642857142857143
+ },
+ {
+  "id": "x28.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.00014185714285714284
+ },
+ {
+  "id": "x28.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.00014185714285714284
+ },
+ {
+  "id": "x28.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.00014185714285714284
+ },
+ {
+  "id": "x28.3",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.00014185714285714284
+ },
+ {
+  "id": "x28.4",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.00014185714285714284
+ },
+ {
+  "id": "x28.5",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.00014185714285714284
+ },
+ {
+  "id": "x28.6",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.00014185714285714284
+ },
+ {
+  "id": "x29.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0004948
+ },
+ {
+  "id": "x29.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0004948
+ },
+ {
+  "id": "x29.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0004948
+ },
+ {
+  "id": "x29.3",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0004948
+ },
+ {
+  "id": "x29.4",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0004948
+ },
+ {
+  "id": "x29.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0001554
+ },
+ {
+  "id": "x29.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0001554
+ },
+ {
+  "id": "x29.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0001554
+ },
+ {
+  "id": "x29.3",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0001554
+ },
+ {
+  "id": "x29.4",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0001554
+ },
+ {
+  "id": "x32.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0006068571428571428
+ },
+ {
+  "id": "x32.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0006068571428571428
+ },
+ {
+  "id": "x32.2",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0006068571428571428
+ },
+ {
+  "id": "x32.3",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 2,
+  "cost": 0.0006068571428571428
+ },
+ {
+  "id": "x32.4",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0006068571428571428
+ },
+ {
+  "id": "x32.5",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0006068571428571428
+ },
+ {
+  "id": "x32.6",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0006068571428571428
+ },
+ {
+  "id": "x32.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00019857142857142857
+ },
+ {
+  "id": "x32.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.00019857142857142857
+ },
+ {
+  "id": "x32.2",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00019857142857142857
+ },
+ {
+  "id": "x32.3",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.00019857142857142857
+ },
+ {
+  "id": "x32.4",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.00019857142857142857
+ },
+ {
+  "id": "x32.5",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.00019857142857142857
+ },
+ {
+  "id": "x32.6",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.00019857142857142857
+ },
+ {
+  "id": "x35.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.00046
+ },
+ {
+  "id": "x35.1",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.00046
+ },
+ {
+  "id": "x35.2",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00046
+ },
+ {
+  "id": "x35.3",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.00046
+ },
+ {
+  "id": "x35.4",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 2,
+  "cost": 0.00046
+ },
+ {
+  "id": "x35.5",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.00046
+ },
+ {
+  "id": "x35.6",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.00046
+ },
+ {
+  "id": "x35.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00015
+ },
+ {
+  "id": "x35.1",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00015
+ },
+ {
+  "id": "x35.2",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.00015
+ },
+ {
+  "id": "x35.3",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.00015
+ },
+ {
+  "id": "x35.4",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.00015
+ },
+ {
+  "id": "x35.5",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.00015
+ },
+ {
+  "id": "x35.6",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.00015
+ },
+ {
+  "id": "x36.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0007848000000000001
+ },
+ {
+  "id": "x36.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0007848000000000001
+ },
+ {
+  "id": "x36.2",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0007848000000000001
+ },
+ {
+  "id": "x36.3",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0007848000000000001
+ },
+ {
+  "id": "x36.4",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 2,
+  "cost": 0.0007848000000000001
+ },
+ {
+  "id": "x36.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0002112
+ },
+ {
+  "id": "x36.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0002112
+ },
+ {
+  "id": "x36.2",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0002112
+ },
+ {
+  "id": "x36.3",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0002112
+ },
+ {
+  "id": "x36.4",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0002112
+ },
+ {
+  "id": "x37.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0006293333333333333
+ },
+ {
+  "id": "x37.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0006293333333333333
+ },
+ {
+  "id": "x37.2",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0006293333333333333
+ },
+ {
+  "id": "x37.3",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.0006293333333333333
+ },
+ {
+  "id": "x37.4",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0006293333333333333
+ },
+ {
+  "id": "x37.5",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0006293333333333333
+ },
+ {
+  "id": "x37.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0002025
+ },
+ {
+  "id": "x37.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0002025
+ },
+ {
+  "id": "x37.2",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0002025
+ },
+ {
+  "id": "x37.3",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.0002025
+ },
+ {
+  "id": "x37.4",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0002025
+ },
+ {
+  "id": "x37.5",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.0002025
+ },
+ {
+  "id": "x39.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0004752
+ },
+ {
+  "id": "x39.1",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0004752
+ },
+ {
+  "id": "x39.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0004752
+ },
+ {
+  "id": "x39.3",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0004752
+ },
+ {
+  "id": "x39.4",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 2,
+  "cost": 0.0004752
+ },
+ {
+  "id": "x39.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0001586
+ },
+ {
+  "id": "x39.1",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.0001586
+ },
+ {
+  "id": "x39.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.0001586
+ },
+ {
+  "id": "x39.3",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0001586
+ },
+ {
+  "id": "x39.4",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0001586
+ },
+ {
+  "id": "x40.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0005271428571428572
+ },
+ {
+  "id": "x40.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0005271428571428572
+ },
+ {
+  "id": "x40.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0005271428571428572
+ },
+ {
+  "id": "x40.3",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0005271428571428572
+ },
+ {
+  "id": "x40.4",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0005271428571428572
+ },
+ {
+  "id": "x40.5",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.0005271428571428572
+ },
+ {
+  "id": "x40.6",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 2,
+  "cost": 0.0005271428571428572
+ },
+ {
+  "id": "x40.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.00016614285714285713
+ },
+ {
+  "id": "x40.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.00016614285714285713
+ },
+ {
+  "id": "x40.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.00016614285714285713
+ },
+ {
+  "id": "x40.3",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.00016614285714285713
+ },
+ {
+  "id": "x40.4",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.00016614285714285713
+ },
+ {
+  "id": "x40.5",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.00016614285714285713
+ },
+ {
+  "id": "x40.6",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.00016614285714285713
+ },
+ {
+  "id": "x41.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0008255
+ },
+ {
+  "id": "x41.1",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0008255
+ },
+ {
+  "id": "x41.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0008255
+ },
+ {
+  "id": "x41.3",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0008255
+ },
+ {
+  "id": "x41.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.00028775
+ },
+ {
+  "id": "x41.1",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00028775
+ },
+ {
+  "id": "x41.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.00028775
+ },
+ {
+  "id": "x41.3",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.00028775
+ },
+ {
+  "id": "x43.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0006333333333333333
+ },
+ {
+  "id": "x43.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.0006333333333333333
+ },
+ {
+  "id": "x43.2",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0006333333333333333
+ },
+ {
+  "id": "x43.3",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0006333333333333333
+ },
+ {
+  "id": "x43.4",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0006333333333333333
+ },
+ {
+  "id": "x43.5",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 2,
+  "cost": 0.0006333333333333333
+ },
+ {
+  "id": "x43.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.00019800000000000002
+ },
+ {
+  "id": "x43.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 5,
+  "cost": 0.00019800000000000002
+ },
+ {
+  "id": "x43.2",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.00019800000000000002
+ },
+ {
+  "id": "x43.3",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.00019800000000000002
+ },
+ {
+  "id": "x43.4",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.00019800000000000002
+ },
+ {
+  "id": "x43.5",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.00019800000000000002
+ },
+ {
+  "id": "x44.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0007232
+ },
+ {
+  "id": "x44.1",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0007232
+ },
+ {
+  "id": "x44.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0007232
+ },
+ {
+  "id": "x44.3",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0007232
+ },
+ {
+  "id": "x44.4",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0007232
+ },
+ {
+  "id": "x44.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 5,
+  "cost": 0.0002902
+ },
+ {
+  "id": "x44.1",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 3,
+  "cost": 0.0002902
+ },
+ {
+  "id": "x44.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0002902
+ },
+ {
+  "id": "x44.3",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0002902
+ },
+ {
+  "id": "x44.4",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.0002902
+ },
+ {
+  "id": "x45.0",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0010228
+ },
+ {
+  "id": "x45.1",
+  "mine": "G",
+  "model": "claude-sonnet-5-6",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.0010228
+ },
+ {
+  "id": "x45.2",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.0010228
+ },
+ {
+  "id": "x45.3",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0010228
+ },
+ {
+  "id": "x45.4",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.0010228
+ },
+ {
+  "id": "x45.0",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.000201
+ },
+ {
+  "id": "x45.1",
+  "mine": "G",
+  "model": "gpt-6.1-terra",
+  "type": "G",
+  "imp": 4,
+  "cost": 0.000201
+ },
+ {
+  "id": "x45.2",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.000201
+ },
+ {
+  "id": "x45.3",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.000201
+ },
+ {
+  "id": "x45.4",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.000201
+ },
+ {
+  "id": "x46.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 5,
+  "cost": 0.001063
+ },
+ {
+  "id": "x46.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.001063
+ },
+ {
+  "id": "x46.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.001063
+ },
+ {
+  "id": "x46.3",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 2,
+  "cost": 0.001063
+ },
+ {
+  "id": "x46.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.00031325
+ },
+ {
+  "id": "x46.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.00031325
+ },
+ {
+  "id": "x46.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.00031325
+ },
+ {
+  "id": "x46.3",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.00031325
+ },
+ {
+  "id": "x47.0",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.000536
+ },
+ {
+  "id": "x47.1",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 3,
+  "cost": 0.000536
+ },
+ {
+  "id": "x47.2",
+  "mine": "R",
+  "model": "claude-sonnet-5-6",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.000536
+ },
+ {
+  "id": "x47.3",
+  "mine": "C",
+  "model": "claude-sonnet-5-6",
+  "type": "C",
+  "imp": 3,
+  "cost": 0.000536
+ },
+ {
+  "id": "x47.0",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.000177
+ },
+ {
+  "id": "x47.1",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 2,
+  "cost": 0.000177
+ },
+ {
+  "id": "x47.2",
+  "mine": "R",
+  "model": "gpt-6.1-terra",
+  "type": "R",
+  "imp": 4,
+  "cost": 0.000177
+ },
+ {
+  "id": "x47.3",
+  "mine": "C",
+  "model": "gpt-6.1-terra",
+  "type": "C",
+  "imp": 4,
+  "cost": 0.000177
+ }
+]

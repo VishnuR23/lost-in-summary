@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nIn a benchmark covering social attributes including age, race, gender, disability and socioeconomic status, Claude Opus 5.5 answered 89.6% of questions with clear context correctly, versus 82.1% for Opus 5. Both scored near 100% on ambiguous questions. Opus 5.5 showed slight bias: it abstained more often when a clear answer confirmed a stereotype than when it contradicted one, though less so than Opus 5. Tests used no system prompt and generally disabled thinking.\n\nPOINTS:\n1. Accuracy on ambiguous questions was close to 100%.\n2. Accuracy on clear questions rose to 89.6%, from 82.1% for Opus 5.\n3. The model leans slightly: it declines to answer more often when the correct answer would confirm a stereotype.\n4. The test was run without the system prompt.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093261.294349,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 315,
+  "out_tok": 25,
+  "cost": 0.00044
+ }
+}

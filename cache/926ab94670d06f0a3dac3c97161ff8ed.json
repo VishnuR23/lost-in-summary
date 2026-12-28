@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe passage reports results on the Indirect Prompt Injection (IPI) benchmark, developed by Gray Swan with government and developer partners, with Claude models tested without the extra product-level injection protections. Claude Haiku 5.5 cut attack success at k=15 from 83.2% (Haiku 4.5) to 7.1%. Its per-domain rates were 0.2% for coding, 4.0% for tool use, and 24.4% for GUI computer use, the main remaining weakness. It trails Sonnet 5.5 (3.4%), Opus 5.5 (1.0%), and Fable 5.1 (1.0%), and is comparable to Gemini 3.8 Flash (5.5%) and GPT-6 Astra (8.5%). Gemini 4 Argon was most robust among non-Claude models (0.7%).\n\nPOINTS:\n1. Attack success fell more than tenfold compared with Haiku 4.5.\n2. It was highly robust in coding.\n3. Most of the remaining weakness is in computer use (24.4% attack success).\n4. It was less robust than Anthropic's most recent models.\n5. The model was tested without the extra protections used in real products.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093268.621354,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 574,
+  "out_tok": 218,
+  "cost": 0.0001664
+ }
+}

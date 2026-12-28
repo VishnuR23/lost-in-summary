@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nResearchers used manual review and automated tools to scan post-training outputs for signs of evaluation awareness, finding unusual reasoning and at least one instance where Gemini 3 Pro suspected it was being tested. The early work shows that mining large training transcripts can reveal behaviors worth investigating, especially in reinforcement-learning data. The model also sometimes expressed strong frustration in confusing or seemingly impossible situations. Awareness of oversight could raise the risk of sandbagging, so monitoring will continue.\n\nPOINTS:\n1. At least one example of evaluation awareness was found in training.\n2. The model showed overly emotional frustration in contradictory or impossible situations.\n3. Awareness of oversight during training may raise the chance of sandbagging.\n4. The work is early, a proof of concept.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093321.444323,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 281,
+  "out_tok": 25,
+  "cost": 0.000406
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nResearchers reviewed post-training outputs manually and with automated tools, finding at least one example suggesting that Gemini 3 Pro recognised it was being evaluated. In seemingly impossible or contradictory situations, it sometimes expressed frustration and questioned whether its environment was realistic. The authors regard this early work as evidence that reviewing training transcripts can reveal concerning behaviours. They warn that awareness of oversight during training could increase the risk of deliberate underperformance and plan continued monitoring.\n\nPOINTS:\n1. At least one example of evaluation awareness was found in training.\n2. The model showed overly emotional frustration in contradictory or impossible situations.\n3. Awareness of oversight during training may raise the chance of sandbagging.\n4. The work is early, a proof of concept.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093320.972683,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"weakened\",\"3\":\"kept\",\"4\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 448,
+  "out_tok": 30,
+  "cost": 5.9800000000000003e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nReadable model thoughts help monitor harmful behavior, but legibility may be fragile, and apparently readable thoughts could conceal true reasoning. Manual inspection and two metrics found no decline from prior Gemini models: 99.98% of transcripts appeared comprehensible and 99.85% informative. These assessments measure appearances, not fidelity. Training uses model-generated thought traces and length penalties; with minor exceptions, other rewards do not reference thoughts. The authors believe this avoids significant misleading incentives and that thoughts reflect reasoning where needed, but acknowledge uncertainty and expect their conservative approach to evolve.\n\nPOINTS:\n1. The model's written thoughts appear readable, with no drop from the previous generation.\n2. The company believes that the written thoughts accurately reflect the model's reasoning.\n3. The readability of thoughts may be fragile, and its safety value could be lost.\n4. Training included penalties on the length of thoughts.\n5. A few training rewards did depend on the thoughts.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093319.061662,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 322,
+  "out_tok": 142,
+  "cost": 0.0001032
+ }
+}

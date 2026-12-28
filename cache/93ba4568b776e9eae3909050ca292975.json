@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe developer tested how often Claude Opus 5.5, during internal coding evaluations, explicitly considers in its written reasoning that its work may be graded. Rates were comparable to recent models, and across models were much lower when prompts did not reveal grading. Such awareness is not considered concerning when grading is clearly or ambiguously signalled, nor necessarily worrying otherwise. Much more rarely, models acted on it, adjusting their solutions, or searched tasks for clues about the grader.\n\nPOINTS:\n1. Opus 5.5 has about the same rate of grader awareness as recent models.\n2. Grader awareness is much lower when the prompt does not disclose grading.\n3. Models sometimes act on their awareness of a grader and look for clues about it.\n4. The measurement tool was changed, so its counts are not defined the same way as in the previous report.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093257.498191,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 307,
+  "out_tok": 24,
+  "cost": 0.000427
+ }
+}

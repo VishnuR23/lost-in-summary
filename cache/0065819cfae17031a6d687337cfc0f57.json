@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nGoogle DeepMind's testing suggests Gemini 3 Pro cannot yet meaningfully accelerate AI research. On a benchmark of multi-hour machine learning engineering tasks (using five of seven, excluding two needing internet access), it outperformed Gemini 2.5 but remained substantially below the alert threshold for \"Critical Capability Levels\", the company's markers of potentially severe risk. External testers found its ability to sabotage AI research had grown, but judged autonomous catastrophic harm during internal deployment unlikely. Internal experts agreed.\n\nPOINTS:\n1. The aggregate score is still well below the alert threshold.\n2. Gemini 3 Pro is better able to sabotage AI research than earlier Gemini models.\n3. It is unlikely to be able to cause catastrophic harm by itself through sabotage.\n4. It does not reliably succeed at complex, multi-step sabotage.\n5. The benchmark covers only a narrow part of what AI researchers do.\n6. Two of the benchmark's challenges were left out.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093310.179334,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"missing\",\"5\":\"missing\",\"6\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 532,
+  "out_tok": 41,
+  "cost": 7.37e-05
+ }
+}

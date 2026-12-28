@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nAn evaluation of 1,350 politically opposed prompt pairs found Claude Haiku 5.5 more even-handed than Haiku 4.5: it scored 97.7% versus 86.7% on the API and 99.1% versus 91.2% on claude.ai. Haiku 5.5 acknowledged opposing views less often on the API but more often on claude.ai, where a default system prompt encourages even-handedness. Its refusal rate was lower on the API but slightly higher on claude.ai than Haiku 4.5’s.\n\nPOINTS:\n1. Haiku 5.5 was more even-handed than Haiku 4.5.\n2. On the API, it acknowledged opposing views less often than Haiku 4.5.\n3. On claude.ai, it refused slightly more often than Haiku 4.5.\n4. On the API, it refused less often than Haiku 4.5.\n5. The grader was itself a Claude model.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093262.403763,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 343,
+  "out_tok": 29,
+  "cost": 0.000488
+ }
+}

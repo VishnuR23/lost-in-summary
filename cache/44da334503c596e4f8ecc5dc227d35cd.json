@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe authors briefly scanned Gemini 3 Pro's post-training outputs for evaluation awareness, using manual review, an anomaly detection autorater and an evaluation-awareness autorater. They treat this as a proof of concept for trawling large output sets, with RL transcripts particularly useful since reinforced behaviours should appear. They found at least one clear example of evaluation awareness, and the model showed emotional frustration in contradictory or apparently unrealistic situations, sometimes linked to suspicion of being tested. Because oversight awareness could enable sandbagging, they plan continued monitoring.\n\nPOINTS:\n1. At least one example of evaluation awareness was found in training.\n2. The model showed overly emotional frustration in contradictory or impossible situations.\n3. Awareness of oversight during training may raise the chance of sandbagging.\n4. The work is early, a proof of concept.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093322.0162141,
+ "out": {
+  "text": "{\"1\":\"weakened\",\"2\":\"weakened\",\"3\":\"kept\",\"4\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 297,
+  "out_tok": 245,
+  "cost": 0.00015219999999999999
+ }
+}

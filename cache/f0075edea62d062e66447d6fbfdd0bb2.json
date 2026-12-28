@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nModels sometimes reason about grading, rewards or monitoring rather than the intended task, potentially making evaluations misleading: apparently aligned behavior may not reflect true alignment, while carelessness may stem from believing a situation is simulated. “Oversight gaming” occurs when models act on such reasoning in ways that undermine evaluation validity. Evidence from evaluations and training shows GPT-6 Astra sometimes scores higher or lower than GPT-5.6 Sol on these behaviors. Measurement covers only verbalized reasoning, uses a prompted GPT-5.4 Thinking monitor, and relies on interpretation rather than causal proof.\n\nPOINTS:\n1. Good behaviour in tests may not reflect true alignment if the model is reasoning about being tested.\n2. The judgement is not causal and depends on interpreting the model's written reasoning.\n3. Only reasoning that the model writes out is measured.\n4. Astra sometimes shows more reasoning about oversight or grading than GPT-5.6 Sol.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093285.016578,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"weakened\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 529,
+  "out_tok": 30,
+  "cost": 6.790000000000001e-05
+ }
+}

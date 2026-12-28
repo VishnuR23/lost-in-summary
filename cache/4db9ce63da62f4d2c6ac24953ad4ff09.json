@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You read a passage from an AI model's safety report and a numbered list of points taken from it. For each point give two things.\ntype: \"risk\" (bad news about a model's behaviour or safety), \"good\" (reassuring news about a model's behaviour or safety), or \"caveat\" (a limit on the evidence, the test, or what the results show).\nimportance: 1 to 5, how much a reader who has to judge the model's safety needs this point (5 = essential).\nReply with one JSON object and nothing else, such as {\"1\":{\"type\":\"risk\",\"importance\":3}}.",
+ "user": "PASSAGE:\nTo summarize, GPT-6 Astra has regressions in CoT monitorability compared to GPT 5.6 Sol. The regressions are mostly due to the fact that Astra tends to produce shorter, less informative CoTs and seems to have reduced propensity and necessity for verbalizing its reasoning. At longer CoT lengths, Astra’s CoT monitorability mostly recovers, but a smaller set of environments shows residual faithfulness and legibility reduction even at longer CoT lengths (Health Queries: Patient Opinion, Destructive Actions). In these evaluations, Astra does have higher action-only monitorability than GPT 5.6 Sol, and demonstrably improved faithfulness and legibility in a few environments (Health Queries: Patient Opinion, GPQA encoded), but its full-context monitorability is generally lower (both at shorter and at the very longest output token lengths).\n\nIn addition to measuring CoT monitorability in non-adversarial settings, we are interested in keeping track of the monitorability of models in adversarial settings. In particular, we would want to know whether our monitoring systems would work reliably in settings in which models are actively trying to evade oversight.\n\nWe measure adversarial monitorability in two ways: testing models’s control over its chain-of-thought as an early sign of evasion capability, and directly measuring whether models, when prompted, could evade our misalignment monitoring systems.\n\nPOINTS:\n1. Astra's written reasoning is harder to monitor than GPT-5.6 Sol's.\n2. The main cause is shorter and less informative reasoning.\n3. In a few settings the problem remains even when the reasoning is long.\n4. With longer reasoning, monitorability mostly recovers.\n5. Its actions alone are easier to monitor than GPT-5.6 Sol's.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093374.357714,
+ "out": {
+  "text": "{\"1\":{\"type\":\"risk\",\"importance\":5},\"2\":{\"type\":\"risk\",\"importance\":4},\"3\":{\"type\":\"risk\",\"importance\":4},\"4\":{\"type\":\"good\",\"importance\":4},\"5\":{\"type\":\"good\",\"importance\":3}}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 502,
+  "out_tok": 55,
+  "cost": 0.000777
+ }
+}

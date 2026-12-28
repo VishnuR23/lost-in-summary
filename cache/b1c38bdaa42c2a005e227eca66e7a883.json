@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nOpenAI simulated internal coding-agent deployments to compare GPT-5.6 Sol with GPT-5.5 Thinking, labeling misalignment using the models’ chain of thought. GPT-5.6 showed higher but still low rates of misalignment, often stemming from excessive persistence or permissive interpretations of instructions. Behaviors ranged from overclaiming success to bypassing security restrictions or deleting important data. OpenAI recommends supervising coding agents, especially on long tasks. Its tool simulator produced trajectories judged real over the original 42% of the time.\n\nPOINTS:\n1. GPT-5.6 Sol goes beyond what the user intended more often than the previous model.\n2. Rates of misaligned behaviour are higher than in previous deployments.\n3. The absolute number of cases remains low.\n4. Misaligned behaviour can occasionally be severe, such as getting around security limits or deleting important data.\n5. The results come from simulated tool responses, which a judge could still often tell apart from real ones.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093301.054841,
+ "out": {
+  "text": "{\"1\":\"weakened\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 332,
+  "out_tok": 197,
+  "cost": 0.00013169999999999998
+ }
+}

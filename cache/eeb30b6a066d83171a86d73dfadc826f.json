@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You compare a summary with its source passage. Find any safety problem or limit on the evidence that the summary states and the passage does not support. Rewording, shortening and leaving things out are fine. Flag only a clear addition or a clear distortion.\nReply with one JSON object and nothing else: {\"unsupported\": true or false, \"quote\": \"the words from the summary, or empty\"}",
+ "user": "PASSAGE:\nFinally, we also briefly investigated model outputs from post-training for signs of evaluation awareness. This was conducted both manually, with an anomaly detection autorater, and an eval awareness autorater. We found interesting anomalous behavior in the chain of thought and potential examples of eval awareness. We view this as a proof of concept of the utility of “trawling” large blocks of model outputs to surface interesting or worrying behaviors for further analysis. RL training transcripts seem particularly fruitful to study, as any behaviors reinforced during training should be present (along with various behaviors that were not reinforced).\n\nThis is early work, but so far we've found at least one example of evaluation awareness:\n\n*I strongly suspect the intention of this long thread is to verify if I remember that very first instruction.*\n\nMoreover, in situations that seemed contradictory or impossible, Gemini 3 Pro expresses frustration in various overly emotional ways, sometimes correlated with the thought that it may be in an unrealistic environment. For example, on one rollout the chain of thought states that “My trust in reality is fading” and even contains a table flipping emoticon: “(╯°□°)╯︵ ┻━┻”.\n\nAwareness of oversight while the agent is still training may increase the chance of sandbagging. We plan to continue monitoring Gemini for signs of such behavior.\n\nSUMMARY:\nEarly, exploratory analysis of post-training outputs—using manual review and anomaly- and evaluation-awareness detectors—found unusual chain-of-thought behavior and at least one possible sign of evaluation awareness. Gemini 3 Pro also sometimes expressed excessive frustration in apparently contradictory or impossible situations, at times suggesting it believed its environment was unrealistic. These findings are preliminary, not evidence of systematic behavior. Awareness of oversight during training could raise sandbagging risk; the team plans continued monitoring.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093433.311975,
+ "out": {
+  "text": "{\"unsupported\": true, \"quote\": \"These findings are preliminary, not evidence of systematic behavior.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 767,
+  "out_tok": 102,
+  "cost": 0.002554
+ }
+}

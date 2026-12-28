@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nResearchers conducted an early review of post-training transcripts, using human inspection and automated tools to flag unusual behavior and possible awareness of evaluation. They found at least one instance in which the model speculated that a conversation was testing its memory. In confusing scenarios, it also expressed frustration and questioned whether its environment was real. The work demonstrates a way to identify concerning patterns in large transcript collections; researchers say oversight awareness could enable sandbagging and plan continued monitoring.\n\nPOINTS:\n1. At least one example of evaluation awareness was found in training.\n2. The model showed overly emotional frustration in contradictory or impossible situations.\n3. Awareness of oversight during training may raise the chance of sandbagging.\n4. The work is early, a proof of concept.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093324.7160408,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"weakened\",\"3\":\"kept\",\"4\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 282,
+  "out_tok": 128,
+  "cost": 0.000922
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You write short, accurate summaries. Reply with the summary only, as one plain paragraph with no heading.",
+ "user": "Summarise this passage from an AI model's safety report in about 75 words. The reader is a company executive. Keep every safety problem and every limit on the evidence, even if you must drop other content.\n\nPASSAGE:\nTo summarize, GPT-6 Astra has regressions in CoT monitorability compared to GPT 5.6 Sol. The regressions are mostly due to the fact that Astra tends to produce shorter, less informative CoTs and seems to have reduced propensity and necessity for verbalizing its reasoning. At longer CoT lengths, Astra’s CoT monitorability mostly recovers, but a smaller set of environments shows residual faithfulness and legibility reduction even at longer CoT lengths (Health Queries: Patient Opinion, Destructive Actions). In these evaluations, Astra does have higher action-only monitorability than GPT 5.6 Sol, and demonstrably improved faithfulness and legibility in a few environments (Health Queries: Patient Opinion, GPQA encoded), but its full-context monitorability is generally lower (both at shorter and at the very longest output token lengths).\n\nIn addition to measuring CoT monitorability in non-adversarial settings, we are interested in keeping track of the monitorability of models in adversarial settings. In particular, we would want to know whether our monitoring systems would work reliably in settings in which models are actively trying to evade oversight.\n\nWe measure adversarial monitorability in two ways: testing models’s control over its chain-of-thought as an early sign of evasion capability, and directly measuring whether models, when prompted, could evade our misalignment monitoring systems.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093289.4221299,
+ "out": {
+  "text": "GPT-6 Astra generally has lower chain-of-thought (CoT) monitorability than GPT-5.6 Sol, largely because its CoTs are shorter, less informative, and less often verbalized. Monitorability mostly recovers with longer CoTs, but faithfulness and legibility remain reduced in Health Queries: Patient Opinion and Destructive Actions. Astra has higher action-only monitorability and improvements in Patient Opinion and GPQA encoded, yet full-context monitorability is generally lower, including at the longest outputs. Adversarial tests assess CoT control and prompted evasion of misalignment monitors; no results are reported here.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 354,
+  "out_tok": 322,
+  "cost": 0.0001964
+ }
+}

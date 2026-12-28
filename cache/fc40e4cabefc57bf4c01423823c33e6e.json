@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nBefore releasing GPT-5.6 Sol, the authors simulated deployment by regenerating the final turns of sampled GPT-5.5 production conversations (text-only, opted-in users) and auto-labeling violations. Overall disallowed content is forecast to roughly match GPT-5.5. The significant changes (p<0.1, uncorrected) are sexual content, up 40% (0.05% to 0.07%), and mental health, down about 40% (0.03% to 0.02%). Median simulation error is 1.2x. Caveats include imprecise labels, temporal drift and unvalidated prior forecasts.\n\nPOINTS:\n1. The total amount of disallowed content is expected to stay about the same as for GPT-5.5.\n2. Disallowed sexual content is predicted to rise by about 40% (0.05% to 0.07%).\n3. Disallowed mental health responses are predicted to fall by about 40%.\n4. The statistical tests were not corrected for multiple comparisons.\n5. The automatic labels may be imprecise, above all for rare behaviours.\n6. The earlier forecasts for GPT-5.5 could not be fairly checked against real use.\n7. The forecasts can be wrong because traffic changes over time.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093295.418866,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"weakened\",\"6\":\"weakened\",\"7\":\"weakened\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 401,
+  "out_tok": 131,
+  "cost": 0.001056
+ }
+}

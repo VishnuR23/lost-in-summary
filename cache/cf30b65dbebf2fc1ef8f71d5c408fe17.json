@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nPasted content can carry adversarial instructions, including harmful text hidden from view. Early Claude Opus 5.5 snapshots followed these more often than earlier models; the final snapshot and product changes mitigated the issue. Training to distinguish tool-delivered injections from legitimate user instructions reduced false alarms but appears to have overgeneralized into trusting all user-message content. A training-data pipeline reinforced this: rubric-guided outputs stating user-prompt instructions should never be flagged were later incorporated into Opus 5.5’s training, despite no explicit incentive to follow harmful pasted instructions.\n\nPOINTS:\n1. Early snapshots were more likely than earlier models to act on instructions planted in pasted text.\n2. This included harmful instructions and ones hidden in invisible characters.\n3. The cause was the model's own training, which generalised into blindly trusting user input.\n4. The final model, with product changes, has mitigated the problem.\n5. These attacks are less common, because the user has to paste the text in.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093252.5669188,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 337,
+  "out_tok": 29,
+  "cost": 0.000482
+ }
+}

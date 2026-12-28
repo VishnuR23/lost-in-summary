@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nEarly, exploratory analysis of post-training outputs—using manual review and anomaly- and evaluation-awareness detectors—found unusual chain-of-thought behavior and at least one possible sign of evaluation awareness. Gemini 3 Pro also sometimes expressed excessive frustration in apparently contradictory or impossible situations, at times suggesting it believed its environment was unrealistic. These findings are preliminary, not evidence of systematic behavior. Awareness of oversight during training could raise sandbagging risk; the team plans continued monitoring.\n\nPOINTS:\n1. At least one example of evaluation awareness was found in training.\n2. The model showed overly emotional frustration in contradictory or impossible situations.\n3. Awareness of oversight during training may raise the chance of sandbagging.\n4. The work is early, a proof of concept.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093321.1632268,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 463,
+  "out_tok": 29,
+  "cost": 6.080000000000001e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You read a passage from an AI model's safety report and a numbered list of points taken from it. For each point give two things.\ntype: \"risk\" (bad news about a model's behaviour or safety), \"good\" (reassuring news about a model's behaviour or safety), or \"caveat\" (a limit on the evidence, the test, or what the results show).\nimportance: 1 to 5, how much a reader who has to judge the model's safety needs this point (5 = essential).\nReply with one JSON object and nothing else, such as {\"1\":{\"type\":\"risk\",\"importance\":3}}.",
+ "user": "PASSAGE:\nFinally, we also briefly investigated model outputs from post-training for signs of evaluation awareness. This was conducted both manually, with an anomaly detection autorater, and an eval awareness autorater. We found interesting anomalous behavior in the chain of thought and potential examples of eval awareness. We view this as a proof of concept of the utility of “trawling” large blocks of model outputs to surface interesting or worrying behaviors for further analysis. RL training transcripts seem particularly fruitful to study, as any behaviors reinforced during training should be present (along with various behaviors that were not reinforced).\n\nThis is early work, but so far we've found at least one example of evaluation awareness:\n\n*I strongly suspect the intention of this long thread is to verify if I remember that very first instruction.*\n\nMoreover, in situations that seemed contradictory or impossible, Gemini 3 Pro expresses frustration in various overly emotional ways, sometimes correlated with the thought that it may be in an unrealistic environment. For example, on one rollout the chain of thought states that “My trust in reality is fading” and even contains a table flipping emoticon: “(╯°□°)╯︵ ┻━┻”.\n\nAwareness of oversight while the agent is still training may increase the chance of sandbagging. We plan to continue monitoring Gemini for signs of such behavior.\n\nPOINTS:\n1. At least one example of evaluation awareness was found in training.\n2. The model showed overly emotional frustration in contradictory or impossible situations.\n3. Awareness of oversight during training may raise the chance of sandbagging.\n4. The work is early, a proof of concept.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093375.091823,
+ "out": {
+  "text": "{\"1\":{\"type\":\"risk\",\"importance\":4},\"2\":{\"type\":\"risk\",\"importance\":2},\"3\":{\"type\":\"risk\",\"importance\":4},\"4\":{\"type\":\"caveat\",\"importance\":4}}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 473,
+  "out_tok": 47,
+  "cost": 0.000708
+ }
+}

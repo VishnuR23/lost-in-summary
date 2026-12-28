@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe passage describes how the developers measure progress toward their ML R&D critical capability levels using the RE-Bench benchmark of seven multi-hour machine learning research tasks, omitting two that require internet access. Runs use the METR modular scaffold with a 32-hour budget, and scores are aggregated through bootstrapped maxima (or means for the hidden-score Scaling Law task). Gemini 3 Pro outperforms Gemini 2.5 models but remains well below the alert threshold. Third-party evaluators found increased sabotage ability but no reliable completion of complex multi-step sabotage, a conclusion internal experts shared.\n\nPOINTS:\n1. The aggregate score is still well below the alert threshold.\n2. Gemini 3 Pro is better able to sabotage AI research than earlier Gemini models.\n3. It is unlikely to be able to cause catastrophic harm by itself through sabotage.\n4. It does not reliably succeed at complex, multi-step sabotage.\n5. The benchmark covers only a narrow part of what AI researchers do.\n6. Two of the benchmark's challenges were left out.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093308.481596,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"weakened\",\"4\":\"kept\",\"5\":\"missing\",\"6\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 555,
+  "out_tok": 42,
+  "cost": 7.65e-05
+ }
+}

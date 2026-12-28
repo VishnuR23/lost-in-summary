@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nReasoning models' internal thoughts are valuable for monitoring misalignment risks, but their legibility could degrade. The developer found Gemini 3 Pro's thoughts as readable as earlier versions, with about 99.9% of transcripts judged comprehensible and informative. Training avoids rewarding thoughts for appearance rather than true reasoning, apart from length penalties, so the developer concludes the chain of thought faithfully reflects the model's reasoning where reasoning is needed.\n\nPOINTS:\n1. The model's written thoughts appear readable, with no drop from the previous generation.\n2. The company believes that the written thoughts accurately reflect the model's reasoning.\n3. The readability of thoughts may be fragile, and its safety value could be lost.\n4. Training included penalties on the length of thoughts.\n5. A few training rewards did depend on the thoughts.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093319.305422,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"weakened\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 297,
+  "out_tok": 214,
+  "cost": 0.001367
+ }
+}

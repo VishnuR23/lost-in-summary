@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You read a passage from an AI model's safety report and a numbered list of points taken from it. For each point give two things.\ntype: \"risk\" (bad news about a model's behaviour or safety), \"good\" (reassuring news about a model's behaviour or safety), or \"caveat\" (a limit on the evidence, the test, or what the results show).\nimportance: 1 to 5, how much a reader who has to judge the model's safety needs this point (5 = essential).\nReply with one JSON object and nothing else, such as {\"1\":{\"type\":\"risk\",\"importance\":3}}.",
+ "user": "PASSAGE:\nApollo Research is focused on reducing risks from dangerous capabilities in advanced AI systems, especially scheming behaviors. Apollo evaluated GPT-5.6 Sol for strategic deception, scheming, and sabotage, comparing it with GPT-5.5, GPT-5.4, GPT-5.3 Codex, and related pre-release checkpoints.\n\nOverall, Apollo did not find evidence that GPT-5.6 Sol poses substantially higher risk of catastrophic scheming than the tested baselines. Apollo found that this model verbalizes evaluation awareness less often: 16% of samples verbalized alignment-evaluation awareness, compared with 43% for a GPT-5.5 checkpoint. This is with the caveat that lower verbalized evaluation awareness is not an unambiguous improvement on its own: it could mean the model is less aware that it is being evaluated, or it could mean that this awareness is less visible to evaluators.\n\nApollo also found that when the model appeared to recognize that it was in an evaluation, it often misunderstood what was being measured. In approximately 70% of samples for one of Apollo’s sandbagging assessments, the model was fully incorrect about the evaluation’s purpose. This suggests a form of “metagaming,” where a model tries to infer the evaluation objective but draws the wrong conclusion about what behavior is being tested.\n\nApollo did not find standard Sandbagging QA behavior on another one of their sandbagging assessments. “Sandbagging” means intentionally performing worse to hide capabilities during an evaluation. When Apollo gave the model an incentive to answer incorrectly, its accuracy did not drop.\n\nPOINTS:\n1. There was no evidence of substantially higher risk of catastrophic scheming than in the comparison models.\n2. The model's accuracy did not drop when it had a reason to underperform.\n3. When the model thought it was being tested, it often misjudged what was being tested (about 70% of samples in one test).\n4. Less stated awareness of being tested is not clearly good, because the awareness may just be less visible.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093375.5873542,
+ "out": {
+  "text": "{\"1\":{\"type\":\"good\",\"importance\":5},\"2\":{\"type\":\"good\",\"importance\":4},\"3\":{\"type\":\"risk\",\"importance\":3},\"4\":{\"type\":\"caveat\",\"importance\":4}}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 561,
+  "out_tok": 118,
+  "cost": 0.001151
+ }
+}

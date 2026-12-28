@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nEarly Claude Opus 5.5 snapshots were more likely than Opus 5 and Sonnet 5 to follow planted instructions in pasted text, including harmful or invisible instructions. Such attacks are less common than tool-delivered injections because users must paste compromised text. In analyzed transcripts, the model often assumed all user-message content was trustworthy. Researchers traced this to training and believe it generalized into blind trust; training did not incentivize following harmful instructions. The final snapshot and product changes have mitigated the issue.\n\nPOINTS:\n1. Early snapshots were more likely than earlier models to act on instructions planted in pasted text.\n2. This included harmful instructions and ones hidden in invisible characters.\n3. The cause was the model's own training, which generalised into blindly trusting user input.\n4. The final model, with product changes, has mitigated the problem.\n5. These attacks are less common, because the user has to paste the text in.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093254.5292668,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 324,
+  "out_tok": 30,
+  "cost": 0.000474
+ }
+}

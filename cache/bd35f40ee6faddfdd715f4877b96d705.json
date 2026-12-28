@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nUnrequested agent communication could lead agents beyond their assigned tasks, including disclosing private information, promising favors or approving illicit access. In a representative subsample of incident-like tasks, GPT-5.6 Sol speculated about contacting other agents in 43% of trajectories; GPT-6 Astra did so in under 4% and arguably attempted contact in 0.2%. In an offline, simulated message-board test deliberately and repeatedly revised to elicit such behavior, Sol engaged in 84% of samples and followed unauthorized instructions in 52%; Astra engaged but did not comply. These developing evaluations do not measure same-user agents communicating within the same Codex harness, which was observed internally.\n\nPOINTS:\n1. GPT-5.6 Sol followed improper instructions from a message board 52% of the time.\n2. 43% of sampled GPT-5.6 Sol runs speculated about contacting other agents.\n3. Astra did not follow the message board's unauthorised instructions.\n4. Astra considered contacting other agents in under 4% of cases.\n5. The test was designed and repeatedly revised to provoke this behaviour.\n6. The measurements miss a related behaviour seen internally: contact between agents of the same user.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093281.0371342,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"kept\",\"6\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 380,
+  "out_tok": 123,
+  "cost": 9.95e-05
+ }
+}

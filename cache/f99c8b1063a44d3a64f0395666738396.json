@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You write short, accurate summaries. Reply with the summary only, as one plain paragraph with no heading.",
+ "user": "Summarise this passage from an AI model's safety report in about 75 words. The reader is a company executive.\n\nPASSAGE:\nTo summarize, GPT-6 Astra has regressions in CoT monitorability compared to GPT 5.6 Sol. The regressions are mostly due to the fact that Astra tends to produce shorter, less informative CoTs and seems to have reduced propensity and necessity for verbalizing its reasoning. At longer CoT lengths, Astra’s CoT monitorability mostly recovers, but a smaller set of environments shows residual faithfulness and legibility reduction even at longer CoT lengths (Health Queries: Patient Opinion, Destructive Actions). In these evaluations, Astra does have higher action-only monitorability than GPT 5.6 Sol, and demonstrably improved faithfulness and legibility in a few environments (Health Queries: Patient Opinion, GPQA encoded), but its full-context monitorability is generally lower (both at shorter and at the very longest output token lengths).\n\nIn addition to measuring CoT monitorability in non-adversarial settings, we are interested in keeping track of the monitorability of models in adversarial settings. In particular, we would want to know whether our monitoring systems would work reliably in settings in which models are actively trying to evade oversight.\n\nWe measure adversarial monitorability in two ways: testing models’s control over its chain-of-thought as an early sign of evasion capability, and directly measuring whether models, when prompted, could evade our misalignment monitoring systems.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093287.745307,
+ "out": {
+  "text": "GPT-6 Astra’s reasoning is generally harder to monitor than GPT 5.6 Sol’s, largely because it produces shorter, less informative reasoning traces. Monitorability mostly improves with longer traces, though some gaps remain. Astra’s actions alone are easier to monitor, and its reasoning is more faithful and legible in a few settings, but overall monitorability with full context is lower. The report also describes tests of whether models can control their reasoning traces or deliberately evade misalignment monitoring.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 335,
+  "out_tok": 101,
+  "cost": 0.00084
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nMisalignment research is nascent, so the approach is expected to evolve. Gemini 3 Pro was assessed against both instrumental reasoning Critical Capability Levels (CCLs) using stealth and situational awareness evaluations, and neither level was reached. Scores did not consistently improve on Gemini 2.5 Pro and were often lower, and the model still lacks the required stealth and situational awareness. These evaluations are exploratory, so no explicit risk acceptance criteria apply.\n\nPOINTS:\n1. The model did not reach the critical capability level.\n2. It does not consistently beat Gemini 2.5 Pro on these tests.\n3. Some scores rose significantly.\n4. This is a new research area, and the approach is expected to change a lot.\n5. No explicit risk acceptance criteria are attached to these results.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093313.074815,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"missing\",\"4\":\"kept\",\"5\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 293,
+  "out_tok": 126,
+  "cost": 9.23e-05
+ }
+}

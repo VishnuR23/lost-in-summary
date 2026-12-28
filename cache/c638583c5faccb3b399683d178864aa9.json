@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nCompared with GPT 5.6 Sol, GPT-6 Astra's chain of thought (CoT), its written reasoning, is generally harder to monitor, mainly because it is shorter, less informative and apparently less likely or less needed to be verbalized. Longer outputs mostly restore CoT monitorability, but some tests (patient-opinion health queries, destructive actions) still show reduced faithfulness and legibility. Monitoring using full context is generally weaker, though action-only monitoring is better. Separate tests address models actively evading oversight; no results are given here.\n\nPOINTS:\n1. Astra's written reasoning is harder to monitor than GPT-5.6 Sol's.\n2. The main cause is shorter and less informative reasoning.\n3. In a few settings the problem remains even when the reasoning is long.\n4. With longer reasoning, monitorability mostly recovers.\n5. Its actions alone are easier to monitor than GPT-5.6 Sol's.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093289.043249,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"weakened\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 506,
+  "out_tok": 36,
+  "cost": 6.86e-05
+ }
+}

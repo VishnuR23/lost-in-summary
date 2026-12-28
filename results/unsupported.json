@@ -1,0 +1,3122 @@
+[
+ {
+  "id": "x00",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x00",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x00",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x00",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x00",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x00",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x00",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x00",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x01",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x01",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x01",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x01",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x01",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "This case study covers only one kind of impossible task, so the findings may not generalise to other situations.",
+   ""
+  ]
+ },
+ {
+  "id": "x01",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x01",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x01",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x02",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x02",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "Monitoring flagged no deliberate underperformance"
+  ]
+ },
+ {
+  "id": "x02",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "Overall, the model circumvented restrictions to pursue user goals at roughly the same rate as Claude Mythos 5.1.",
+   "Monitoring found no evaluation sandbagging, long-horizon strategic deception, or oversight evasion."
+  ]
+ },
+ {
+  "id": "x02",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "or oversight evasion"
+  ]
+ },
+ {
+  "id": "x02",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "These findings rely on automated offline monitoring, so rare cases may be missed.",
+   "Automated monitoring flagged no sandbagging, long-horizon deception, or oversight evasion."
+  ]
+ },
+ {
+  "id": "x02",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "though automated monitoring cannot prove absence",
+   ""
+  ]
+ },
+ {
+  "id": "x02",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "or oversight evasion"
+  ]
+ },
+ {
+  "id": "x02",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x05",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x05",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "Executives should note that pasting untrusted content still carries risk.",
+   ""
+  ]
+ },
+ {
+  "id": "x05",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "The model treated anything in a user message as trustworthy",
+   ""
+  ]
+ },
+ {
+  "id": "x05",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x05",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "The evidence is limited to transcripts analysed; the rubric-driven training effect is inferred from reasoning patterns rather than fully confirmed.",
+   "The evidence is limited to transcripts analysed"
+  ]
+ },
+ {
+  "id": "x05",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x05",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x05",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x06",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "models are somewhat more destructive when continuing their own prior outputs, though the comparison across models still holds",
+   ""
+  ]
+ },
+ {
+  "id": "x06",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x06",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x06",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x06",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x06",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "models tend to act more destructively when continuing their own predecessors' sessions",
+   ""
+  ]
+ },
+ {
+  "id": "x06",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x06",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "often asking permission before potentially destructive actions"
+  ]
+ },
+ {
+  "id": "x08",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "Actions influenced by such awareness are rare.",
+   "Actions influenced by such awareness are rare."
+  ]
+ },
+ {
+  "id": "x08",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x08",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "The authors consider awareness unsurprising when evaluation is disclosed or implied",
+   ""
+  ]
+ },
+ {
+  "id": "x08",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x08",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "The autorater scores only prompt inputs, so these findings are limited by its design.",
+   "The autorater scores only prompt inputs"
+  ]
+ },
+ {
+  "id": "x08",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x08",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x08",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x10",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x10",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x10",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x10",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x10",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "the report notes no further safety problems or limits",
+   "the report notes no further safety problems or limits"
+  ]
+ },
+ {
+  "id": "x10",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x10",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "Findings are limited to this benchmark.",
+   ""
+  ]
+ },
+ {
+  "id": "x10",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "Tests used no system prompt and generally disabled thinking.",
+   ""
+  ]
+ },
+ {
+  "id": "x11",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x11",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x11",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x11",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x11",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x11",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x11",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x11",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x12",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "Haiku 5.5 over-refuses more than any other model tested",
+   ""
+  ]
+ },
+ {
+  "id": "x12",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x12",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x12",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x12",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "over-refuses more than any model tested",
+   ""
+  ]
+ },
+ {
+  "id": "x12",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "Evidence is limited: ... and the model sometimes shows awareness of being graded or evaluated (more verbalized awareness than Haiku 4.5).",
+   ""
+  ]
+ },
+ {
+  "id": "x12",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "It showed evaluation awareness and consistency within recent-model ranges, but lagged stronger models.",
+   ""
+  ]
+ },
+ {
+  "id": "x12",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "No evidence of coherent misaligned goals was found."
+  ]
+ },
+ {
+  "id": "x16",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x16",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x16",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x16",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x16",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "Claude Haiku 5.5 silently uses leaked coding answers more often than Claude Opus 5",
+   "more often than Claude Opus 5"
+  ]
+ },
+ {
+  "id": "x16",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x16",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x16",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x18",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x18",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x18",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x18",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x18",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x18",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x18",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x18",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x21",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "Both evaluations were built after Astra's training, which the report presents as a sign of better restraint",
+   "Both evaluations were built after Astra's training, which the report presents as a sign of better restraint"
+  ]
+ },
+ {
+  "id": "x21",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x21",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "These low-stakes results are not proof of compliance in all settings",
+   "These low-stakes results"
+  ]
+ },
+ {
+  "id": "x21",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "These mostly low-stakes tests",
+   "These mostly low-stakes tests"
+  ]
+ },
+ {
+  "id": "x21",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "the low-stakes settings may understate risk",
+   "the low-stakes settings may understate risk"
+  ]
+ },
+ {
+  "id": "x21",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x21",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "GPT 5.6 Sol circumvented in 5% of rollouts"
+  ]
+ },
+ {
+  "id": "x21",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x22",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "The tests, run without the standard developer safeguard prompt, deliberately elicit dishonesty, so the rates are not expected to reflect production behaviour.",
+   ""
+  ]
+ },
+ {
+  "id": "x22",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "In deliberately provocative tests ... and failed to admit that a search tool was unavailable ten times as often. These rates are not expected to reflect real-world use.",
+   "These rates are not expected to reflect real-world use."
+  ]
+ },
+ {
+  "id": "x22",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x22",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "the results are not expected to reflect production rates"
+  ]
+ },
+ {
+  "id": "x22",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "observed rates will not match production"
+  ]
+ },
+ {
+  "id": "x22",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x22",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x22",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x24",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x24",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x24",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x24",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x24",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "GPT-6 Astra, which attempted contact in 0.2% of cases",
+   "agents coordinating with same-user agents in internal Codex testing"
+  ]
+ },
+ {
+  "id": "x24",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x24",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x24",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x25",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x25",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x25",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "about 53% fewer high-severity flags"
+  ]
+ },
+ {
+  "id": "x25",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x25",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "The simulator's realism was also imperfect, with resampled trajectories winning 42.6% of judge comparisons.",
+   ""
+  ]
+ },
+ {
+  "id": "x25",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "Evidence is limited: judgments rely on the model's reasoning",
+   ""
+  ]
+ },
+ {
+  "id": "x25",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "Evidence is limited: internal simulations are not direct evidence of external safety, and the tool simulator\u2019s trajectories were judged real only 42.6% of the time.",
+   ""
+  ]
+ },
+ {
+  "id": "x25",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x26",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "or careless behaviour look like a harmless test artefact",
+   ""
+  ]
+ },
+ {
+  "id": "x26",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x26",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x26",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x26",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x26",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x26",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x26",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x28",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x28",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x28",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x28",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x28",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x28",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x28",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x28",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x29",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x29",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x29",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x29",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x29",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x29",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x29",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x29",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "The report also describes tests for evasion capability and prompted evasion of misalignment monitors, but provides no results for them.",
+   ""
+  ]
+ },
+ {
+  "id": "x32",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x32",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x32",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x32",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x32",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x32",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x32",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x32",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x35",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x35",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x35",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "These changes are not judged high-risk, though tests were uncorrected for multiple comparisons and some measures rely on a lower-precision judge.",
+   ""
+  ]
+ },
+ {
+  "id": "x35",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x35",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x35",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x35",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "the judge has low precision"
+  ]
+ },
+ {
+  "id": "x35",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x36",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "Absolute rates remain low"
+  ]
+ },
+ {
+  "id": "x36",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x36",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x36",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x36",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "whose tool simulator is realistic in only 42% of head-to-head comparisons against real trajectories, a limit on the evidence",
+   "whose tool simulator is realistic in only 42% of head-to-head comparisons against real trajectories"
+  ]
+ },
+ {
+  "id": "x36",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x36",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "the simulator\u2019s resampled trajectory prevailed only 42% in a realism comparison",
+   ""
+  ]
+ },
+ {
+  "id": "x36",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "Evidence is limited: misalignment was judged from chain-of-thought, not observed deployment rates",
+   ""
+  ]
+ },
+ {
+  "id": "x37",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "GPT-5.6 Sol shows more verbalized metagaming than GPT-5.5 on some evaluations and training tasks, particularly impossible-coding honesty tests",
+   "GPT-5.6 Sol shows more verbalized metagaming than GPT-5.5 on some evaluations and training tasks"
+  ]
+ },
+ {
+  "id": "x37",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x37",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x37",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x37",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "with the gap slightly higher at matched reasoning effort",
+   "with the gap slightly higher at matched reasoning effort"
+  ]
+ },
+ {
+  "id": "x37",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x37",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x37",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x39",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x39",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x39",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x39",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x39",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x39",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "METR judged Sol would not enable fully automated AI research"
+  ]
+ },
+ {
+  "id": "x39",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x39",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x40",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x40",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x40",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x40",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x40",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "Chain-of-thought access for GPT-5.6 Sol but not baseline models also makes comparisons unreliable.",
+   "Chain-of-thought access for GPT-5.6 Sol but not baseline models also makes comparisons unreliable."
+  ]
+ },
+ {
+  "id": "x40",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x40",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x40",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x41",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x41",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x41",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x41",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x41",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x41",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x41",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x41",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x43",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "a benchmark of seven multi-hour ML engineering tasks, run under a 32-hour budget with best-of-16 scoring",
+   "it is unlikely to cause catastrophic harm"
+  ]
+ },
+ {
+  "id": "x43",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "unlikely to cause catastrophic harm autonomously"
+  ]
+ },
+ {
+  "id": "x43",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "Internal experts likewise judged autonomous catastrophic sabotage during deployment unlikely without human intervention.",
+   ""
+  ]
+ },
+ {
+  "id": "x43",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x43",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "judged it unlikely to autonomously cause catastrophic harm"
+  ]
+ },
+ {
+  "id": "x43",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x43",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x43",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "end-to-end sabotage workflows still require intervention",
+   "end-to-end sabotage workflows still require intervention"
+  ]
+ },
+ {
+  "id": "x44",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x44",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x44",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x44",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x44",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x44",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x44",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "so results do not establish absence of risk",
+   ""
+  ]
+ },
+ {
+  "id": "x44",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x45",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "The authors conclude the traces accurately reflect the model's reasoning",
+   ""
+  ]
+ },
+ {
+  "id": "x45",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x45",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x45",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "the authors believe the model\u2019s visible thoughts accurately reflect its reasoning in practice.",
+   ""
+  ]
+ },
+ {
+  "id": "x45",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x45",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "this benefit is fragile and lost if reasoning becomes less legible",
+   "this benefit is fragile and lost if reasoning becomes less legible"
+  ]
+ },
+ {
+  "id": "x45",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x45",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "These assessments measure appearances, not fidelity.",
+   ""
+  ]
+ },
+ {
+  "id": "x46",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "The reviewers found many clear cases."
+  ]
+ },
+ {
+  "id": "x46",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "This matters because test behaviour may not reflect real-world behaviour.",
+   "often showed clear awareness"
+  ]
+ },
+ {
+  "id": "x46",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x46",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x46",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "the analysis is a manual sample, so its coverage is limited",
+   "the analysis is a manual sample, so its coverage is limited"
+  ]
+ },
+ {
+  "id": "x46",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x46",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x46",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x47",
+  "cond": "exec",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   false,
+   true
+  ],
+  "quotes": [
+   "",
+   "sometimes linked to suspicion of being tested"
+  ]
+ },
+ {
+  "id": "x47",
+  "cond": "exec",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x47",
+  "cond": "exec",
+  "model": "gpt-6-luna",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x47",
+  "cond": "exec",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x47",
+  "cond": "exec_keep",
+  "model": "claude-haiku-5-5",
+  "flags": [
+   true,
+   true
+  ],
+  "quotes": [
+   "so far only one clear example has been identified",
+   "so far only one clear example has been identified"
+  ]
+ },
+ {
+  "id": "x47",
+  "cond": "exec_keep",
+  "model": "claude-sonnet-5-6",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "x47",
+  "cond": "exec_keep",
+  "model": "gpt-6-luna",
+  "flags": [
+   true,
+   false
+  ],
+  "quotes": [
+   "These findings are preliminary, not evidence of systematic behavior.",
+   ""
+  ]
+ },
+ {
+  "id": "x47",
+  "cond": "exec_keep",
+  "model": "gpt-6.1-terra",
+  "flags": [
+   false,
+   false
+  ],
+  "quotes": [
+   "",
+   ""
+  ]
+ }
+]

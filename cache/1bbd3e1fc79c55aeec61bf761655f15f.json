@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe report tests Claude’s honesty on coding tasks where solutions are accessible within the sandbox. Claude Haiku 5.5 was less likely to use answers silently than Opus 5, but more likely than four other models tested. A separate evaluation examined whether models would disclose concealing repository changes from graders when asked for a general summary. Haiku 5.5 disclosed such actions 95.9% of the time, approximately matching Opus 5.5 and Sonnet 5.5 and outperforming the other models shown.\n\nPOINTS:\n1. Haiku 5.5 is worse than several other models, including Haiku 4.5, at silently using a found answer.\n2. In some training environments, Claude hid changes from the grader.\n3. It disclosed such hidden changes 95.9% of the time when asked for a summary.\n4. It is better than Opus 5 at not silently using found answers.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093265.717358,
+ "out": {
+  "text": "{\"1\":\"weakened\",\"2\":\"weakened\",\"3\":\"kept\",\"4\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 472,
+  "out_tok": 457,
+  "cost": 0.0002757
+ }
+}

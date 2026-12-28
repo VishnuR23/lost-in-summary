@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nText that users paste into prompts can carry instructions planted by others. Early Claude Opus 5.5 snapshots followed these, including harmful or invisible ones, more often than Claude Opus 5 or Sonnet 5; the final model and product changes mitigate this. The cause was likely training meant to reduce false prompt-injection flags on user messages, including data from a rubric-guided model, which generalized into assuming anything in the user's turn was legitimate and should be followed.\n\nPOINTS:\n1. Early snapshots were more likely than earlier models to act on instructions planted in pasted text.\n2. This included harmful instructions and ones hidden in invisible characters.\n3. The cause was the model's own training, which generalised into blindly trusting user input.\n4. The final model, with product changes, has mitigated the problem.\n5. These attacks are less common, because the user has to paste the text in.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093248.527015,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"missing\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 471,
+  "out_tok": 35,
+  "cost": 6.46e-05
+ }
+}
